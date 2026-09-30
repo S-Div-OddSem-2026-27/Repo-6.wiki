@@ -5,13 +5,11 @@ To develop an automated machine that operates on the voice commands given by the
 
 
 VERSION 1.2  
-
-                                                                                                                                                                                                                                                                                                                                                                           The budget must not exceed 10,000. The weight of the mask should be less than 1kg. The voulme of the mask should be around 3000-5000 cubic cm. The expected response time of the mask is 3-4 seconds.
+                                                                                                                                                                                                                                                                                                                                                                         The budget must not exceed 10,000. The weight of the mask should be less than 1kg. The voulme of the mask should be around 3000-5000 cubic cm. The expected response time of the mask is 3-4 seconds.
 
 
 VERSION 1.3      
-
-                                                                                                                                                                                                                                                                                                       It should operate on the voice command given by the user. It should have mechanical,electrical,actuation and power components. The mask should open when the user gives the command "OPEN MASK" and it should close when the command is "CLOSE MASK". It should work on the voice controlled automation principle. The mask is supposed to change the eye colour from Blue to Red based on the command given. It should work on the RC servo motor and use sensor like tactile push buttons. The should operate smoothly and should be touch-free.
+                                                                                                                                                                                                                                                                                                    It should operate on the voice command given by the user. It should have mechanical,electrical,actuation and power components. The mask should open when the user gives the command "OPEN MASK" and it should close when the command is "CLOSE MASK". It should work on the voice controlled automation principle. The mask is supposed to change the eye colour from Blue to Red based on the command given. It should work on the RC servo motor and use sensor like tactile push buttons. The should operate smoothly and should be touch-free.
 
 
 CONCLUSION
