@@ -15,3 +15,26 @@
 | 11 | Controlled movement | Power-saving function. |
 | 12 | — | Convert user input into bot movement. |
 | 13 | — | Process sensor signals. |
+
+Activity - 2: Morphological Chart
+
+
+<img width="819" height="298" alt="image" src="https://github.com/user-attachments/assets/a004f7f6-6b15-4289-8752-82ef4d14df7e" />
+
+
+
+CONCEPT DESIGN
+
+| Serial No. | **Subfunctions** | **Concept 1** | **Concept 2** | **Concept 3** | **Concept 4** |
+|:---:|---|:---:|:---:|:---:|:---:|
+| 1 | **Voice Command** | AI VC-02 | DF Robot Gravity | Raspberry Pi | ESP32 |
+| 2 | **Colour Change** | TCRT5000 | DF Robot Husky Lens | 5mm RGB LED | WS2812B |
+| 3 | **Faceplate Rotator** | SG90 | MG90 | NEMA 17 Stepper Motor | MG996R |
+| 4 | **Power Supply** | 5V Regulated Battery | 4×AA Rechargeable NiMH | LM2596 DC-DC Buck Converter | 18650 Li-ion Battery |
+| 5 | **Position Control** | MG90S | Arduino Nano | MPU6050 6-Axis IMU Sensor | ESP32 + MPU6050 |
+
+
+
+Activity 3-Function Tree
+
+<img width="869" height="246" alt="image" src="https://github.com/user-attachments/assets/a4478eaf-0734-4cfe-b9df-628080ec5f13" />
