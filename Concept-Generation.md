@@ -37,4 +37,4 @@ CONCEPT DESIGN
 
 Activity 3-Function Tree
 
-<img width="869" height="246" alt="image" src="file:///C:/Users/sanja/Downloads/Concept%20evaulation.jpeg"/>
+<img width="1600" height="995" alt="Concept evaulation" src="https://github.com/user-attachments/assets/ded1106e-2089-40d8-8c83-e13b23f50312" />
