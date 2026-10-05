@@ -1,10 +1,9 @@
 VERSION 1.1(OBJECTIVE)
 
-To design an automated bot that operates on the voice-commands given by the user. It should be made up of lightweight, rigid and durable materials like Polylactic Acid (PLA). It should be touch-free and use voice commands. It should be a simple and user-friendly mechanism. It should have a compact and cost-effective prototype. The bot movement should be optimized by controlling the motor speed. It should demonstrate the integration of sensors, controller and motor.  It should have mechanical, electrical, actuation and power components
-
+Design an automated interactive machine that should respond to user commands through gesture and other suitable inputs. It should be made up of lightweight,rigid and durable materials like polylactic acid (PLA). It should have a simple and user-friendly mechanism . It should have a compact and cost-effective prototype. It should demonstarte the integration of sensors,controller and motor. It should have mechanical,electrical,actuation and power components. It should operate smoothly and should be touch-free.
+                                                                                                                                                                                                                                                                                                                                                                            
 VERSION 1.2(CONSTRAINTS)
 
-The budget must not exceed Rs.10,000. The weight of the bot should be less than 1 kg. The volume of the bot should be around 3000–5000 cubic cm. The expected response time of the bot is 2 seconds.
 
 VERSION 1.3(FUNCTIONS)
 
