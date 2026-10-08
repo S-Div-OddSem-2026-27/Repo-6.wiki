@@ -7,3 +7,14 @@
 | | **Cost** | **6** |
 
 <img width="563" height="161" alt="image" src="https://github.com/user-attachments/assets/481ae676-c355-4d81-9370-27e529f1fba8" />
+
+SKETCH:
+
+CONCEPT 1:
+<img width="1162" height="1600" alt="image" src="https://github.com/user-attachments/assets/23af85a3-bccb-4084-95f0-5ce1f9beb404" />
+
+CONCEPT 2:
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/1364e9c4-d238-4374-b8f1-b541d2a20a7b" />
+
+
+CONCEPT 4:
