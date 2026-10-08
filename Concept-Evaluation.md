@@ -17,4 +17,11 @@ CONCEPT 2:
 <img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/1364e9c4-d238-4374-b8f1-b541d2a20a7b" />
 
 
+
 CONCEPT 4:
+<img width="924" height="1280" alt="image" src="https://github.com/user-attachments/assets/3165f5c2-f56b-469d-8dda-46b6d818e3c7" />
+
+
+Selected concept:
+
+<img width="924" height="1280" alt="image" src="https://github.com/user-attachments/assets/b3b17150-8811-4897-a604-453adb57499d" />
