@@ -23,5 +23,6 @@ CONCEPT 4:
 
 
 Selected concept:
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/1364e9c4-d238-4374-b8f1-b541d2a20a7b" />
 
 
