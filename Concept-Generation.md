@@ -6,8 +6,8 @@
 |        1       | Detect sign                          | Detects emotion                          |   |
 |        2       | Respond fast                         | Gesture recognition                      |   |
 |        3       | Multiple emotions                    | Respond accordingly                      |   |
-|        4       | Gesture sensing                      | Offers supportive conversation           |   |
-|        5       | Voice output                         | Motor moves the bot                      |   |
+|        4       | Voice output                         | Offers supportive conversation           |   |
+|        5       |                                      | Motor moves the bot                      |   |
 |        6       |                                      | Sensor based                             |   |
 |        7       |                                      | Audio output                             |   |
 |        8       |                                      | Voice generation                         |   |
