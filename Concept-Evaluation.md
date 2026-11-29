@@ -16,7 +16,7 @@ CONCEPT 1:
 
 
 CONCEPT 2:
-<img width="1162" height="1600" alt="image" src="https://github.com/user-attachments/assets/23af85a3-bccb-4084-95f0-5ce1f9beb404" />
+<img width="924" height="1280" alt="image" src="https://github.com/user-attachments/assets/3165f5c2-f56b-469d-8dda-46b6d818e3c7" />
 
 CONCEPT 3:
 <img width="1085" height="849" alt="Screenshot (18)" src="https://github.com/user-attachments/assets/86f9bd67-419f-405a-9759-0e0009fcb093" />
@@ -25,7 +25,7 @@ CONCEPT 3:
 
 
 CONCEPT 4:
-<img width="924" height="1280" alt="image" src="https://github.com/user-attachments/assets/3165f5c2-f56b-469d-8dda-46b6d818e3c7" />
+<img width="1162" height="1600" alt="image" src="https://github.com/user-attachments/assets/23af85a3-bccb-4084-95f0-5ce1f9beb404" />
 
 
 Selected concept:
