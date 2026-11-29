@@ -17,12 +17,10 @@
 
 Activity 2:
 
-<img width="819" height="47" alt="image" src="https://github.com/user-attachments/assets/cde8f765-09d1-43f2-af2a-2d88cef2e584" />
 
-<img width="819" height="296" alt="image" src="https://github.com/user-attachments/assets/f794e4f2-2573-4d2d-8332-768e3dc05b63" />
+<img width="1816" height="253" alt="Screenshot (17)" src="https://github.com/user-attachments/assets/849520cb-9801-4bf6-b013-80ec61a66ccd" />
 
-
-<img width="821" height="113" alt="image" src="https://github.com/user-attachments/assets/7e169446-a473-4572-b726-2a77d32b0067" />
+<img width="1684" height="719" alt="Screenshot (16)" src="https://github.com/user-attachments/assets/bc33b95c-bfce-4db2-891b-a998a07389ce" />
 
 
 FUNCTION TREE:
