@@ -11,10 +11,11 @@
 SKETCH:
 
 CONCEPT 1:
-<img width="1162" height="1600" alt="image" src="https://github.com/user-attachments/assets/23af85a3-bccb-4084-95f0-5ce1f9beb404" />
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/1364e9c4-d238-4374-b8f1-b541d2a20a7b" />
+
 
 CONCEPT 2:
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/1364e9c4-d238-4374-b8f1-b541d2a20a7b" />
+<img width="1162" height="1600" alt="image" src="https://github.com/user-attachments/assets/23af85a3-bccb-4084-95f0-5ce1f9beb404" />
 
 CONCEPT 3:
 <img width="1085" height="849" alt="Screenshot (18)" src="https://github.com/user-attachments/assets/86f9bd67-419f-405a-9759-0e0009fcb093" />
