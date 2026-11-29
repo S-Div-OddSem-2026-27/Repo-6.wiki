@@ -6,7 +6,8 @@
 | | **Use of standard parts** | **6** |
 | | **Cost** | **6** |
 
-<img width="563" height="161" alt="image" src="https://github.com/user-attachments/assets/481ae676-c355-4d81-9370-27e529f1fba8" />
+<img width="1718" height="442" alt="Screenshot (19)" src="https://github.com/user-attachments/assets/6b2e4fd9-ea4d-425b-af0a-5e5a391e256c" />
+tps://github.com/user-attachments/assets/481ae676-c355-4d81-9370-27e529f1fba8" />
 
 SKETCH:
 
